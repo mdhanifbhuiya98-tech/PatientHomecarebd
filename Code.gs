@@ -1,6 +1,6 @@
 // Patient Home Care BD - Backend (Google Apps Script)
 // 1) Run setup() once.  2) Deploy > Manage deployments > pencil > New version > Deploy (Execute as: Me, Access: Anyone).
-const TABLES = ['employees', 'clients', 'income', 'expenses', 'salaries', 'settings', 'users', 'invoices'];
+const TABLES = ['employees', 'clients', 'income', 'expenses', 'salaries', 'settings', 'users', 'invoices', 'advances'];
 const TTL = 21600;              // login session length (seconds, max allowed by CacheService = 6 hours)
 const FOLDER = 'PHC_BD_Files';
 
